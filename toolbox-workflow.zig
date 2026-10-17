@@ -176,7 +176,7 @@ pub fn main() !void {
         \\  end
         \\
         \\  test do
-        \\    system "#{{bin}}/{s}", "--clean"
+        \\    system "#{{bin}}/{s}", "--help"
         \\  end
         \\end
         \\
